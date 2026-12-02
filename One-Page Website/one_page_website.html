@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet the Pets</title>
+</head>
+<body>
+<header id="home">
+<nav aria-label="Main menu">
+<a href="#home">Home</a>
+<a href="#pictures">Pictures</a>
+<a href="#video">Video</a>
+<a href="#contact">Contact</a>
+</nav>
+<h1>Meet the Pets</h1>
+<p>Meet a bearded dragon and two curious kittens.</p>
+</header>
+
+<main>
+<section id="pictures">
+<h2>Pet Pictures</h2>
+<img src="beardedDragon.png" alt="Bearded dragon on a log" width="250">
+<img src="cat.png" alt="Two kittens" width="250">
+</section>
+
+<section id="video">
+<h2>Bearded Dragon Video</h2>
+<iframe
+src="https://upload.wikimedia.org/wikipedia/commons/0/06/Pogona_vitticeps_-_captivity_Kanagawa_-_2025_11_29.webm"
+title="Short clip of a bearded dragon"
+width="480"
+height="270"
+allowfullscreen>
+</iframe>
+<p>
+<a href="https://commons.wikimedia.org/wiki/File:Pogona_vitticeps_-_captivity_Kanagawa_-_2025_11_29.webm">Watch the clip on Wikimedia Commons</a>.
+Video by Nesnad, unmodified,
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<p>
+<label for="name">Name</label>
+<input id="name" name="name" type="text" required>
+</p>
+<p>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required>
+</p>
+<p>
+<label for="message">Message</label><br>
+<textarea id="message" name="message" rows="4" required></textarea>
+</p>
+<button type="submit">Submit</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>Meet the Pets | One-Page Website Project</p>
+</footer>
+</body>
+</html>
